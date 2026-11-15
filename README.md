@@ -1,6 +1,31 @@
-# Hive Copilot
+# Yelp Analytics & Hive Copilot
 
-This repository now keeps only the Python Hive Copilot app and the React-based Streamlit custom component that renders the UI.
+**Data analysis notebooks, SQL exploration, visualizations, and a mock-first analytics assistant prototype.**
+
+This repository preserves the original Yelp analysis artifacts **alongside** a newer Hive Copilot interface built with Streamlit, a React/TSX custom component, and a FastAPI stub backend.
+
+> **Project status:** The Yelp notebooks and charts remain available for review. Hive Copilot currently supports local mock interactions; live Hive/Hadoop connectivity is not yet implemented.
+
+## Explore the work
+
+| Area | Where to look |
+| --- | --- |
+| Yelp data analysis | [Yelp analysis notebook](notebooks/Yelp_Business_Analysis.ipynb) |
+| Visualizations and findings | [Charts gallery](charts/) |
+| SQL and schema | [Queries](queries/) · [Database schema](full_schema.sql) |
+| Additional analysis | [Weather and mood notebook](notebooks/Weather_Mood_Analysis.ipynb) · [Report](Reports/Weather_Mood_Analysis_Report.md) |
+| Hive Copilot prototype | [Application source](hive_copilot/) |
+| Verification | [Tests](tests/) |
+
+### Selected Yelp visualizations
+
+| City coverage | Restaurant rating distribution |
+| --- | --- |
+| ![Yelp business distribution across cities](charts/top_10_cities.png) | ![Yelp ratings by restaurant type](charts/rating_distribution_by_type.png) |
+
+## Hive Copilot prototype
+
+The local app demonstrates a chat interface, SQL preview, schema navigation, results tables, and dashboard elements. The backend endpoints are currently stubs, and displayed data is mock-first rather than connected to a production Hive service.
 
 ## Current Status
 
